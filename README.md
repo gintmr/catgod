@@ -4,6 +4,8 @@
 
 **在线玩：https://gintmr.github.io/catgod/**
 
+菜单最下面的按钮可以切换中文和英文。[English below](#english)
+
 ![别惹猫神](card.jpg)
 
 ## 怎么玩
@@ -28,4 +30,30 @@
 
 ---
 
-**Don't Mess with the Cat God**: a browser toy about a tabby with a temper. Pet it, tease it, or steal its food. Works on phones and desktops, no install. The interface is in Chinese.
+## English
+
+**Don't Mess with the Cat God** is a small browser game about a tabby cat with a temper. It runs on phones and computers, with nothing to install.
+
+**Play in English: https://gintmr.github.io/catgod/en/**
+
+You can switch between Chinese and English with the button at the bottom of the menu.
+
+### How to play
+
+- **Pet**: pet the cat and it relaxes. Tease it and its ears go flat, then it hisses, then it swipes at you. You can also pick it up and carry it.
+- **Feather**: draw circles and see how many times the cat can spin.
+- **RC mouse**: drive a toy mouse with the joystick and steal the cat's food without getting caught. On a computer, use the arrow keys or WASD.
+- **Toy fish**: wait for the cat to bite, pull back, then release to launch it.
+- **Laser**: lead the cat around at night and wreck the room. If the owner wakes up, let go so the cat can pretend to be asleep.
+- **Food and Cats**: four kinds of food, and nine cats with different personalities.
+
+If there is no sound, tap the screen once. On an iPhone, turn off silent mode.
+
+### Run it locally
+
+Download `index.html` and open it in a browser. Everything is drawn with code, with no framework and no network requests. Your progress is saved only in your own browser.
+
+### Sound credits
+
+- Music: "Glitter Blast" by Kevin MacLeod ([incompetech.com](https://incompetech.com)), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), edited into a loop.
+- Meows, purring, hissing and eating sounds: CC0 recordings of real cats from [Freesound](https://freesound.org) and [BigSoundBank](https://bigsoundbank.com), trimmed.
