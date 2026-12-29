@@ -2,7 +2,7 @@
 
 一只会记仇的狸花猫，网页打开就能玩，手机电脑都行。
 
-**在线玩：https://gintmr.github.io/maoshen/**
+**在线玩：https://gintmr.github.io/catgod/**
 
 ![别惹猫神](card.jpg)
 
